@@ -1,0 +1,44 @@
+{
+ "lalibela": {
+  "n_cands": 132,
+  "n_sites": 24,
+  "cand_median_m": 8830,
+  "null_median_m": 3146,
+  "within_500": {
+   "cand_pct": 2.3,
+   "null_pct": 1.8,
+   "lift": 1.29
+  },
+  "within_1000": {
+   "cand_pct": 5.3,
+   "null_pct": 6.7,
+   "lift": 0.79
+  },
+  "within_2000": {
+   "cand_pct": 6.8,
+   "null_pct": 24.4,
+   "lift": 0.28
+  }
+ },
+ "aksum": {
+  "n_cands": 271,
+  "n_sites": 36,
+  "cand_median_m": 9099,
+  "null_median_m": 2589,
+  "within_500": {
+   "cand_pct": 1.5,
+   "null_pct": 2.7,
+   "lift": 0.54
+  },
+  "within_1000": {
+   "cand_pct": 3.3,
+   "null_pct": 10.2,
+   "lift": 0.33
+  },
+  "within_2000": {
+   "cand_pct": 6.6,
+   "null_pct": 34.0,
+   "lift": 0.2
+  }
+ }
+}
