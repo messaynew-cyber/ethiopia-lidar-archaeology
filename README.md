@@ -78,3 +78,24 @@ cliff-edge artefacts. The value is in the *ranking*, not the list.
 
 Code MIT. Data: Copernicus DEM © ESA/Airbus (Copernicus licence, free use with
 attribution). Do not treat any output as a verified archaeological site.
+
+## Results — Aksum (2026-12-19)
+
+AOI: 38.6–38.9 E, 14.0–14.3 N (~0.3° × 0.3°, ~1000 px wide)
+
+- **271 candidates** at the same 99.5th-percentile threshold
+- Top 5:
+
+| lon | lat | score | px |
+|---|---|---|---|
+| 38.67864 | 14.11737 | 3.26 | 43 |
+| 38.77143 | 14.21028 | 2.99 | 131 |
+| 38.61306 | 14.20619 | 2.91 | 72 |
+| 38.64443 | 14.06511 | 2.84 | 83 |
+| 38.61548 | 14.0... | 2.8 | — |
+
+Output: `out/aksum_hillshade_candidates.png`, `out/aksum_candidates.json`
+
+Scores are **lower** than Lalibela's (3.26 vs 6.81) because Aksum sits on much
+gentler terrain — the anomaly signal is weaker, and the DEM resolution (30 m)
+is coarser than the Aksum stelae field itself (~1 km across).
